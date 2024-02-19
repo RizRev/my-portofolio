@@ -286,7 +286,190 @@ export default async function Page() {
                     <p style={{
                         fontSize: 24,
                         opacity: 0.8
-                    }}>My Stack Development</p>
+                    }}>My Stack Development</p>                    
+                </div>
+                <div  style={{
+                    display: "flex",
+                    justifyContent: "space-evenly"
+                }}>
+                    <div style={{
+                        display: "flex",
+                        flexDirection: "column",
+                        justifyContent: "center",
+                        alignSelf: "center",
+                        alignItems: "center"
+                    }}>
+                        <div style={{
+                            width: 130,
+                            display: "flex",
+                            flexDirection: "row",
+                            flexWrap: "wrap",
+                            justifyContent: "space-between",
+                            rowGap: 15
+                        }}>
+                            <Image
+                            src="/Next - Mono.png"
+                            alt="Next"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                            <Image
+                            src="/React - Mono.png"
+                            alt="React"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                            <Image
+                            src="/Vue - Mono.png"
+                            alt="Vue"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                        </div>
+                        <p style={{
+                            marginTop: 25
+                        }}>Front-End Framework</p>
+                    </div>
+                    <div style={{
+                        display: "flex",
+                        flexDirection: "column",
+                        justifyContent: "center",
+                        alignSelf: "center",
+                        alignItems: "center"
+                    }}>
+                        <div style={{
+                            width: 130,
+                            display: "flex",
+                            flexDirection: "row",
+                            flexWrap: "wrap",
+                            justifyContent: "center"
+                        }}>
+                            <Image
+                            src="/Pg - Mono.png"
+                            alt="Pg"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                        </div>
+                        <p style={{
+                            marginTop: 25
+                        }}>Database</p>
+                    </div>
+                    <div style={{
+                        display: "flex",
+                        flexDirection: "column",
+                        justifyContent: "center",
+                        alignSelf: "center",
+                        alignItems: "center"
+                    }}>
+                        <div style={{
+                            width: 130,
+                            display: "flex",
+                            flexDirection: "row",
+                            flexWrap: "wrap",
+                            justifyContent: "space-between",
+                            rowGap: 15
+                        }}>
+                            <Image
+                            src="/Node - Mono.png"
+                            alt="Node"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                            <Image
+                            src="/CSS - Mono.png"
+                            alt="CSS"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                            <Image
+                            src="/HTML - Mono.png"
+                            alt="HTML"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                            <Image
+                            src="/JS - Mono.png"
+                            alt="JS"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                            <Image
+                            src="/Ts - Mono.png"
+                            alt="Ts"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                        </div>
+                        <p style={{
+                            marginTop: 25
+                        }}>Basic</p>
+                    </div>
+                    <div style={{
+                        display: "flex",
+                        flexDirection: "column",
+                        justifyContent: "center",
+                        alignSelf: "center",
+                        alignItems: "center"
+                    }}>
+                        <div style={{
+                            width: 130,
+                            display: "flex",
+                            flexDirection: "row",
+                            flexWrap: "wrap",
+                            justifyContent: "center"
+                        }}>
+                            <Image
+                            style={{
+                                backgroundColor: "#1a1a1a",
+                                borderRadius: 15
+                            }}
+                            src="/Express - Mono.png"
+                            alt="Express"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                        </div>
+                        <p style={{
+                            marginTop: 25
+                        }}>Backend</p>
+                    </div>
+                    <div style={{
+                        display: "flex",
+                        flexDirection: "column",
+                        justifyContent: "center",
+                        alignSelf: "center",
+                        alignItems: "center"
+                    }}>
+                        <div style={{
+                            width: 130,
+                            display: "flex",
+                            flexDirection: "row",
+                            flexWrap: "wrap",
+                            justifyContent: "center"
+                        }}>
+                            <Image
+                            src="/Docker - Mono.png"
+                            alt="Docker"
+                            width={54}
+                            height={54}
+                            priority
+                            />
+                        </div>
+                        <p style={{
+                            marginTop: 25
+                        }}>Development and Optimization</p>
+                    </div>
                 </div>
             </div>
             {/* Row 4 */}
