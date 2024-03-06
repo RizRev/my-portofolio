@@ -81,7 +81,7 @@ export default async function Page() {
                         fontSize: 17,
                         color: "#77818F",
                         marginBottom: 15
-                    }}>I'm from Indonesia and working as Developer. Build some Web and Apps to make your life so Easy</p>
+                    }}>I&apos;m from Indonesia and working as Developer. Build some Web and Apps to make your life so Easy</p>
                     <p style={{
                         fontSize: 17,
                         color: "#77818F",
@@ -213,7 +213,7 @@ export default async function Page() {
                 }}>
                     <p style={{
                         fontSize: 24,
-                    }}>Companies I've worked with</p>
+                    }}>Companies I&apos;ve worked with</p>
                 </div>
                 <div style={{
                     display: "flex",
@@ -240,7 +240,7 @@ export default async function Page() {
                         <p style={{
                             textAlign: "center",
                             color: "#77818F",
-                        }}>PT Pegadaian, Indonesia's largest pawnshop, plays a crucial role in community empowerment by providing accessible financial services and loans.</p>
+                        }}>PT Pegadaian, Indonesia&apos;s largest pawnshop, plays a crucial role in community empowerment by providing accessible financial services and loans.</p>
                     </div>
                     <div style={{
                         width: 400,
@@ -487,7 +487,7 @@ export default async function Page() {
                 borderBottomWidth: 1,
                 borderColor:"#2A323E",
             }}>
-                <p>I'm looking for freelance, enjoy to share your project with me</p>
+                <p>I&apos;m looking for freelance, enjoy to share your project with me</p>
                 <p>Call me</p>
                 <p>2024 </p>
             </div>
