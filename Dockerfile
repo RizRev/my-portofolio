@@ -7,9 +7,6 @@ WORKDIR /app
 COPY package*.json ./
 COPY node_modules .
 
-# Menginstal dependensi
-RUN npm install
-
 # Menyalin kode sumber aplikasi
 COPY . .
 
