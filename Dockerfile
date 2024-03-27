@@ -1,15 +1,19 @@
-FROM node:alpine AS build
+FROM node:latest
 
-WORKDIR /app
+# Membuat direktori kerja di dalam container
+WORKDIR /usr/src/app
 
-COPY package.json .
+# Menyalin package.json dan package-lock.json untuk instalasi dependensi
+COPY package*.json ./
 
+# Menginstal dependensi
 RUN npm install
 
+# Menyalin kode sumber aplikasi
 COPY . .
 
+# Membangun aplikasi Next.js
 RUN npm run build
 
-EXPOSE 3000
-
+# Menjalankan aplikasi
 CMD ["npm", "start"]
