@@ -1,109 +1,35 @@
 import Image from "next/image"
+import "./style.css";
 
 export default async function Page() {
     return (
         <div>
-            <div style={{
-                height: 50,
-                width: 1365,
-                marginInline: "auto",
-                borderInlineWidth: 1,
-                borderColor:"#2A323E",
-            }}>
-                <div style={{
-                    height: 50,
-                    width: 455,
-                    marginInline: "auto",
-                    borderInlineWidth: 1,
-                    borderColor:"#2A323E",
-                }}>
+            <div className="home-header-outer">
+                <div className="home-header-inner">
                 </div>
             </div>
-            <div style={{
-                height: 210,
-                borderTopWidth:1,
-                borderBottomWidth:1,
-                borderColor:"#2A323E",
-            }}>
-                <div style={{
-                    // padding: "auto",
-                    height: "100%",
-                    display: 'flex',
-                    flexDirection: 'row',
-                    width: 1365,
-                    borderInlineWidth: 1,
-                    borderColor:"#2A323E",
-                    marginInline: "auto",
-                    alignItems: "center",
-                }}>
-                    <p style={{
-                        fontSize:120,
-                        fontWeight:"bold",
-                        marginLeft: 70
-                    }}>Revanda .</p>
-                    <div style={{
-                        paddingTop: 3,
-                        width: 100,
-                        height: 35,
-                        marginTop: -80,
-                        backgroundColor:"orange",
-                        borderRadius: 25
-                    }}>
-                        <p style={{
-                            textAlign: "center"
-                            // marginTop: -80
-                            // alignSelf: 'flex-start'
-                        }}>Hallo</p>
+            <div className="home-banner">
+                <div className="home-banner-inner">
+                    <p className="home-banner-title">Revanda .</p>
+                    <div className="home-banner-badge">
+                        <p className="home-banner-badge-text">Hallo</p>
                     </div>
                 </div>
             </div>
             {/* Row 2 */}
-            <div style={{
-                display: 'flex',
-                flexDirection: 'row',
-                justifyContent: 'center',
-                height: 515,
-                borderBottomWidth: 1,
-                borderColor:"#2A323E"
-            }}>
-                <div style={{
-                    borderInlineWidth: 1,
-                    borderColor:"#2A323E",
-                    width: 455,
-                    padding: 35
-                }}>
-                    <p style={{
-                        fontSize: 46,
-                        fontWeight: "bold",
-                        marginBottom: 15
-                    }}>About me</p>
-                    <p style={{
-                        fontSize: 17,
-                        color: "#77818F",
-                        marginBottom: 15
-                    }}>I&apos;m from Indonesia and working as Developer. Build some Web and Apps to make your life so Easy</p>
-                    <p style={{
-                        fontSize: 17,
-                        color: "#77818F",
-                        marginBottom: 15
-                    }}>likes to explore the latest Technology to achieve Perfect and Efficient results</p>
+            <div className="home-row2">
+                <div className="home-about-container">
+                    <p className="home-about-title">About me</p>
+                    <p className="home-about-desc">I&apos;m from Indonesia and working as Developer. Build some Web and Apps to make your life so Easy</p>
+                    <p className="home-about-desc">likes to explore the latest Technology to achieve Perfect and Efficient results</p>
                 </div>
-                <div style={{
-                    width: 455,
-                }}>
+                <div className="home-about-img-container">
                     <Image
-                    style={{
-                        margin: "auto",
-                        marginTop: "35px", 
-                        borderRadius: "20px", 
-                        backgroundColor: "blue",
-                        objectFit: "cover",
-                        height:410
-                    }}
+                    className="home-about-img"
                     src="/me2.png"
                     alt="me"
                     width={410}
-                    height={400}
+                    height={410}
                     priority
                     />
                 </div>
@@ -268,12 +194,14 @@ export default async function Page() {
             </div>
             {/* Row 4 */}
             <div style={{
-                height: 400,
+                height: 450,
                 width: 1365,
                 marginInline: "auto",
                 borderInlineWidth: 1,
                 borderBottomWidth: 1,
                 borderColor:"#2A323E",
+                display: "flex",
+                flexDirection: "column",                
             }}>
                 <div style={{
                     height: 120,
@@ -281,196 +209,195 @@ export default async function Page() {
                     display: "flex",
                     justifyContent: "center",
                     alignItems: "center",   
-                    alignSelf: "center"
+                    alignSelf: "center",
                 }}>
                     <p style={{
                         fontSize: 24,
                         opacity: 0.8
                     }}>My Stack Development</p>                    
                 </div>
-                <div  style={{
-                    display: "flex",
-                    justifyContent: "space-evenly"
-                }}>
                     <div style={{
-                        display: "flex",
-                        flexDirection: "column",
-                        justifyContent: "center",
-                        alignSelf: "center",
-                        alignItems: "center"
+                        height: 280,
+                        display: "flex", 
+                        flexDirection: "row",
+                        width: "100%",
+                        justifyContent: "space-evenly",
+                        alignItems: "flex-end",
                     }}>
                         <div style={{
-                            width: 130,
                             display: "flex",
-                            flexDirection: "row",
-                            flexWrap: "wrap",
-                            justifyContent: "space-between",
-                            rowGap: 15
+                            flexDirection: "column",
+                            justifyContent: "center",
+                            alignItems: "center"
                         }}>
-                            <Image
-                            src="/Next - Mono.png"
-                            alt="Next"
-                            width={54}
-                            height={54}
-                            priority
-                            />
-                            <Image
-                            src="/React - Mono.png"
-                            alt="React"
-                            width={54}
-                            height={54}
-                            priority
-                            />
-                            <Image
-                            src="/Vue - Mono.png"
-                            alt="Vue"
-                            width={54}
-                            height={54}
-                            priority
-                            />
+                            <div style={{
+                                width: 130,
+                                display: "flex",
+                                flexDirection: "row",
+                                flexWrap: "wrap",
+                                justifyContent: "space-between",
+                                rowGap: 15
+                            }}>
+                                <Image
+                                src="/Next - Mono.png"
+                                alt="Next"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                                <Image
+                                src="/React - Mono.png"
+                                alt="React"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                                <Image
+                                src="/Vue - Mono.png"
+                                alt="Vue"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                            </div>
+                            <p style={{
+                                marginTop: 25
+                            }}>Front-End Framework</p>
                         </div>
-                        <p style={{
-                            marginTop: 25
-                        }}>Front-End Framework</p>
-                    </div>
-                    <div style={{
-                        display: "flex",
-                        flexDirection: "column",
-                        justifyContent: "center",
-                        alignSelf: "center",
-                        alignItems: "center"
-                    }}>
                         <div style={{
-                            width: 130,
                             display: "flex",
-                            flexDirection: "row",
-                            flexWrap: "wrap",
-                            justifyContent: "center"
+                            flexDirection: "column",
+                            justifyContent: "center",
+                            alignItems: "center"
                         }}>
-                            <Image
-                            src="/Pg - Mono.png"
-                            alt="Pg"
-                            width={54}
-                            height={54}
-                            priority
-                            />
+                            <div style={{
+                                width: 130,
+                                display: "flex",
+                                flexDirection: "row",
+                                flexWrap: "wrap",
+                                justifyContent: "center"
+                            }}>
+                                <Image
+                                src="/Pg - Mono.png"
+                                alt="Pg"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                            </div>
+                            <p style={{
+                                marginTop: 25
+                            }}>Database</p>
                         </div>
-                        <p style={{
-                            marginTop: 25
-                        }}>Database</p>
-                    </div>
-                    <div style={{
-                        display: "flex",
-                        flexDirection: "column",
-                        justifyContent: "center",
-                        alignSelf: "center",
-                        alignItems: "center"
-                    }}>
                         <div style={{
-                            width: 130,
                             display: "flex",
-                            flexDirection: "row",
-                            flexWrap: "wrap",
-                            justifyContent: "space-between",
-                            rowGap: 15
+                            flexDirection: "column",
+                            justifyContent: "center",
+                            alignItems: "center"
                         }}>
-                            <Image
-                            src="/Node - Mono.png"
-                            alt="Node"
-                            width={54}
-                            height={54}
-                            priority
-                            />
-                            <Image
-                            src="/CSS - Mono.png"
-                            alt="CSS"
-                            width={54}
-                            height={54}
-                            priority
-                            />
-                            <Image
-                            src="/HTML - Mono.png"
-                            alt="HTML"
-                            width={54}
-                            height={54}
-                            priority
-                            />
-                            <Image
-                            src="/JS - Mono.png"
-                            alt="JS"
-                            width={54}
-                            height={54}
-                            priority
-                            />
-                            <Image
-                            src="/Ts - Mono.png"
-                            alt="Ts"
-                            width={54}
-                            height={54}
-                            priority
-                            />
+                            <div style={{
+                                width: 130,
+                                display: "flex",
+                                flexDirection: "row",
+                                flexWrap: "wrap",
+                                justifyContent: "space-between",
+                                rowGap: 15
+                            }}>
+                                <Image
+                                src="/Node - Mono.png"
+                                alt="Node"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                                <Image
+                                src="/CSS - Mono.png"
+                                alt="CSS"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                                <Image
+                                src="/HTML - Mono.png"
+                                alt="HTML"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                                <Image
+                                src="/JS - Mono.png"
+                                alt="JS"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                                <Image
+                                src="/Ts - Mono.png"
+                                alt="Ts"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                            </div>
+                            <p style={{
+                                marginTop: 25
+                            }}>Basic</p>
                         </div>
-                        <p style={{
-                            marginTop: 25
-                        }}>Basic</p>
-                    </div>
-                    <div style={{
-                        display: "flex",
-                        flexDirection: "column",
-                        justifyContent: "center",
-                        alignSelf: "center",
-                        alignItems: "center"
-                    }}>
                         <div style={{
-                            width: 130,
                             display: "flex",
-                            flexDirection: "row",
-                            flexWrap: "wrap",
-                            justifyContent: "center"
+                            flexDirection: "column",
+                            justifyContent: "center",
+                            alignItems: "center"
                         }}>
-                            <Image
-                            style={{
-                                backgroundColor: "#1a1a1a",
-                                borderRadius: 15
-                            }}
-                            src="/Express - Mono.png"
-                            alt="Express"
-                            width={54}
-                            height={54}
-                            priority
-                            />
+                            <div style={{
+                                width: 130,
+                                display: "flex",
+                                flexDirection: "row",
+                                flexWrap: "wrap",
+                                justifyContent: "center"
+                            }}>
+                                <Image
+                                style={{
+                                    backgroundColor: "#1a1a1a",
+                                    borderRadius: 15
+                                }}
+                                src="/Express - Mono.png"
+                                alt="Express"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                            </div>
+                            <p style={{
+                                marginTop: 25
+                            }}>Backend</p>
                         </div>
-                        <p style={{
-                            marginTop: 25
-                        }}>Backend</p>
-                    </div>
-                    <div style={{
-                        display: "flex",
-                        flexDirection: "column",
-                        justifyContent: "center",
-                        alignSelf: "center",
-                        alignItems: "center"
-                    }}>
                         <div style={{
-                            width: 130,
                             display: "flex",
-                            flexDirection: "row",
-                            flexWrap: "wrap",
-                            justifyContent: "center"
+                            flexDirection: "column",
+                            justifyContent: "center",
+                            alignItems: "center"
                         }}>
-                            <Image
-                            src="/Docker - Mono.png"
-                            alt="Docker"
-                            width={54}
-                            height={54}
-                            priority
-                            />
+                            <div style={{
+                                width: 130,
+                                display: "flex",
+                                flexDirection: "row",
+                                flexWrap: "wrap",
+                                justifyContent: "center"
+                            }}>
+                                <Image
+                                src="/Docker - Mono.png"
+                                alt="Docker"
+                                width={54}
+                                height={54}
+                                priority
+                                />
+                            </div>
+                            <p style={{
+                                marginTop: 25
+                            }}>Development and Optimization</p>
                         </div>
-                        <p style={{
-                            marginTop: 25
-                        }}>Development and Optimization</p>
                     </div>
-                </div>
             </div>
             {/* Row 4 */}
             <div style={{
