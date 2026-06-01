@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"/ → HTTP %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"/home → HTTP %{http_code}\\\\n\" http://localhost:3000/home)",
+      "Bash(kill 27185)",
+      "Bash(curl -s -o /tmp/v2-response.html -w \"HTTP %{http_code} | size: %{size_download} bytes\\\\n\" http://localhost:3001/v2)",
+      "Bash(kill 33620)"
+    ],
+    "additionalDirectories": [
+      "/private/tmp"
+    ]
+  }
+}
