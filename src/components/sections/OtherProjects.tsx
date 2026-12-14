@@ -10,36 +10,6 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: "Prima",
-    description:
-      "Service Operation tool internal Pegadaian — patching data DB, authorization request, user/role management. Koneksi multi-DB (MySQL, DB2, PostgreSQL) via Micro Frontend.",
-    tech: ["React", "Node.js", "Micro Frontend"],
-  },
-  {
-    title: "Dearis",
-    description:
-      "Inventory tracking laptop seluruh karyawan Pegadaian dengan barcode generator, notifikasi email SMTP berdasarkan masa sewa, dan input data via Excel.",
-    tech: ["React", "Node.js", "PostgreSQL", "SMTP"],
-  },
-  {
-    title: "Promise",
-    description:
-      "Risk Loan Management System — pemetaan 600.000+ kontrak kredit base on kolektabilitas di Maps se-Indonesia, pencarian kredit, dan klaim asuransi.",
-    tech: ["React", "Node.js", "Maps API", "SSO"],
-  },
-  {
-    title: "iLeads",
-    description:
-      "Learning Management System Pegadaian untuk pencapaian KPI karyawan. Kuis & learning, integrasi G-Cash/E-Money, terhubung dengan Qubisa, media library, dan report.",
-    tech: ["React", "Node.js"],
-  },
-  {
-    title: "Perisai",
-    description:
-      "Tunggalisasi data Pegadaian dengan auditrail untuk mitigasi fraud / penggandaan data. Suspect detection, role & user management.",
-    tech: ["React", "Node.js"],
-  },
-  {
     title: "Telegram Apps",
     description:
       "Realtime chat clone Telegram dengan Socket.IO push messaging + user authentication.",

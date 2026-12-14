@@ -21,11 +21,11 @@ const experiences: Experience[] = [
     description:
       "Mengembangkan, memelihara, dan meng-upgrade berbagai support apps internal untuk salah satu BUMN terbesar di Indonesia. Membangun aplikasi mulai dari risk loan management hingga learning management.",
     bullets: [
-      "Memetakan 600.000+ kontrak kredit berdasarkan kolektabilitas se-Indonesia di atas Maps (Promise)",
-      "Inventaris tracking laptop seluruh karyawan dengan barcode generator + email notification SMTP (Dearis)",
-      "Learning Management System terintegrasi Qubisa untuk pencapaian KPI karyawan (iLeads)",
-      "Tunggalisasi data + auditrail untuk mitigasi risiko fraud / duplikasi (Perisai)",
-      "Service Operation tools dengan koneksi multi-DB (MySQL, DB2, PostgreSQL) + Micro Frontend (Prima)",
+      "Memetakan 600.000+ kontrak kredit berdasarkan kolektabilitas se-Indonesia di atas Maps",
+      "Inventaris tracking laptop seluruh karyawan dengan barcode generator + email notification SMTP",
+      "Learning Management System terintegrasi Qubisa untuk pencapaian KPI karyawan",
+      "Tunggalisasi data + auditrail untuk mitigasi risiko fraud / duplikasi",
+      "Service Operation tools dengan koneksi multi-DB (MySQL, DB2, PostgreSQL) + Micro Frontend",
     ],
     tech: [
       "React",
@@ -38,7 +38,6 @@ const experiences: Experience[] = [
       "Maps API",
       "SSO",
     ],
-    apps: ["Prima", "Dearis", "Promise", "iLeads", "Perisai"],
   },
   {
     period: "2021 — 2022",
